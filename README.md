@@ -1,42 +1,49 @@
 # Hi, I'm Vilas Wasnik
 
-**Senior Linux & DevOps Engineer** — 15+ years running Linux infrastructure in regulated environments (insurance: Genworth, MetLife, American Family Insurance), now building local-first AI agents for the work I know best.
+**Senior Linux & DevOps Engineer** — 15+ years running Linux infrastructure in regulated environments (insurance: Genworth, MetLife, American Family Insurance), now building local-first AI agents and practical DevOps automation.
 
 Certifications: **RHCSA** (Red Hat) · **CSM** (Certified Scrum Master) · **SAFe Agile Practitioner** · **AWS Certified AI Practitioner**
 
-My day work is RHEL administration, patching and vulnerability remediation, Ansible automation, and application platform engineering. My side work — most of what's below — asks one question: how much of that operational knowledge can an AI agent carry, safely, on hardware you own?
+My day work is RHEL administration, patching and vulnerability remediation, Ansible automation, and application platform engineering. My side work — much of what's below — asks one question: how can AI and automation make infrastructure operations safer, faster, and easier to understand?
 
 ## Featured projects
 
 ### [MrVilsyAgent](https://github.com/vilaswasnik/MrVilsyAgent)
-A local-first personal AI agent for Windows (Tauri, React, TypeScript, Rust). Runs local models through Ollama; reads and drafts email but can never send it; indexes your documents with cited answers; tailors resumes with an honest GAP analysis. One design rule throughout: **reads are free, every write waits for your approval.**
+A local-first personal AI agent for Windows (Tauri, React, TypeScript, Rust). Runs local models through Ollama; reads and drafts email but can never send it; indexes your documents with cited answers.
 
 ### [LinuxGPT-AI-Agent](https://github.com/vilaswasnik/LinuxGPT-AI-Agent)
-Plain-English questions in, Linux commands out (Python). GPT-4 reasoning grounded in a bundled commands database, a safety blocklist checked before anything executes, an educational mode that explains the command it used — and a mock mode that runs with no API key at all.
+Plain-English Linux questions in, commands out (Python). Uses GPT-4 reasoning grounded in a bundled commands database, safety checks, an educational mode, and a bundled command-line interface.
 
 ### [Ansible-AI-DevOps-Agent](https://github.com/vilaswasnik/Ansible-AI-DevOps-Agent)
-A chat front-end for Ansible (Node.js/Express, OpenAI). Type "get OS details" or "run the services check" and it executes the real playbook and streams the output back. Ships with a family of read-only `check_*` playbooks for logs, network, packages, processes, services, and resources.
+A chat front end for Ansible (Node.js/Express, OpenAI). Natural-language requests execute real playbooks and scripts, with live streamed output and approval-gated automation.
 
-## Also here
+### [anapana-Meditation-App](https://github.com/vilaswasnik/anapana-Meditation-App)
+An offline-first meditation timer PWA for Anapana breath meditation — gentle bells, streaks, dark mode, accessibility, and no tracking.
 
-- [mr-agent](https://github.com/vilaswasnik/mr-agent) — a Python agent experiment (active issue tracker).
-- [agentic-ai-devops-os](https://github.com/vilaswasnik/agentic-ai-devops-os) — agentic AI DevOps OS concept work.
-- [agentic-rag-system](https://github.com/vilaswasnik/agentic-rag-system) — a RAG system built with AutoGen (Python).
-- [aaramusic.ai](https://github.com/vilaswasnik/aaramusic.ai) — a music AI app (TypeScript).
-- [anapana](https://github.com/vilaswasnik/anapana) — a JavaScript app around the Anapana meditation practice.
-- [stock-sector-predictions-ai](https://github.com/vilaswasnik/stock-sector-predictions-ai) — ML experiments on stock sector prediction (Python).
-- [AIX-Lab-Simulation](https://github.com/vilaswasnik/AIX-Lab-Simulation) — a shell-based AIX lab simulation.
-- [technology-story-notebook](https://github.com/vilaswasnik/technology-story-notebook) — a notebook for technology stories (HTML).
-- [SnowINCProcess](https://github.com/vilaswasnik/SnowINCProcess) — ServiceNow incident-process work.
+## Labs and experiments
+
+- [ai-agents-learning-lab](https://github.com/vilaswasnik/ai-agents-learning-lab) — LangChain, LangGraph, CrewAI, AutoGen, and Copilot Studio applied to Linux server incident triage.
+- [voice-agent-for-website-customer-support](https://github.com/vilaswasnik/voice-agent-for-website-customer-support) — voice-based website customer support agent.
+- [Prometheus-Grafana-Alertmanager-Blackbox-LAB](https://github.com/vilaswasnik/Prometheus-Grafana-Alertmanager-Blackbox-LAB) — a self-contained monitoring stack using Prometheus, Grafana, Alertmanager, and Blackbox Exporter.
+- [Puppet-LAB](https://github.com/vilaswasnik/Puppet-LAB) — hands-on Puppet infrastructure automation lab.
+- [awx-ansible-lab](https://github.com/vilaswasnik/awx-ansible-lab) — AWX and Ansible automation lab.
+- [agentic-ai-devops-os](https://github.com/vilaswasnik/agentic-ai-devops-os) — multi-agent DevOps automation with AWS Bedrock and Docker.
+- [mr-agent](https://github.com/vilaswasnik/mr-agent) — autonomous GitHub ecosystem auditing and repository maintenance agent.
+- [agentic-rag-system](https://github.com/vilaswasnik/agentic-rag-system) — multi-agent RAG with AutoGen, LangChain, and ChromaDB.
+- [aaramusic.ai](https://github.com/vilaswasnik/aaramusic.ai) — music streaming app with React Native and Expo.
+- [stock-sector-predictions-ai](https://github.com/vilaswasnik/stock-sector-predictions-ai) — AI stock-sector ranking with Flask and scikit-learn.
+- [AIX-Lab-Simulation](https://github.com/vilaswasnik/AIX-Lab-Simulation) — a safe shell-based IBM AIX command-line simulation.
+- [technology-story-notebook](https://github.com/vilaswasnik/technology-story-notebook) — interview stories and technical learning notes.
+- [SnowINCProcess](https://github.com/vilaswasnik/SnowINCProcess) — ServiceNow incident process, SLA, and team-assignment model.
 
 ## Work with me
 
 I'm looking for three kinds of conversation:
 
-- **Try it / break it** — run a POC of any featured project and tell me where it fails; failure reports with specifics are the most valuable issues in these repos.
-- **Contribute** — each featured repo has a CONTRIBUTING.md with concrete good-first-issues (docs, tests, playbooks, database entries — not just code).
-- **Discuss** — local-first agents, approval-gated automation, Ansible at scale, AI for Linux operations. If Discussions are enabled on a repo, that's the front door; otherwise open an Issue.
+- **Try it / break it** — run a POC of any featured project and tell me where it fails; failure reports with specifics are the most valuable feedback.
+- **Contribute** — contribute improvements to the projects, including documentation, tests, automation, and database entries.
+- **Discuss** — local-first agents, approval-gated automation, Ansible at scale, AI for Linux operations, and infrastructure monitoring.
 
-The fastest way to reach me about any of this is a GitHub Issue or Discussion on the relevant repo — I read all of them.
+The fastest way to reach me is through an Issue or Discussion on the relevant repository — I read all of them.
 
 📍 Morrisville, North Carolina · GitHub [@vilaswasnik](https://github.com/vilaswasnik)
