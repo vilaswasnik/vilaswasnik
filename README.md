@@ -55,4 +55,4 @@ I'm looking for three kinds of conversation:
 
 The fastest way to reach me is through an Issue or Discussion on the relevant repository — I read all of them.
 
-📍 Morrisville, North Carolina · GitHub [@vilaswasnik](https://github.com/vilaswasnik)
+📍 Morrisville, North Carolina · 🌐 [My portfolio website](https://muse.ai/s/portfolio-xgxo6xfb8xrxwb2xy/tqcm7Q6sZQf5sGXb8gk31A-gzr6reQRgVM-UVI1EByI) · GitHub [@vilaswasnik](https://github.com/vilaswasnik)
