@@ -10,14 +10,14 @@ Lately I've been building hands-on labs to keep the fundamentals sharp — AWX, 
 
 ## Featured projects
 
-### [MrVilsyAgent](https://github.com/vilaswasnik/MrVilsyAgent)
-A local-first personal AI agent for Windows (Tauri, React, TypeScript, Rust). Runs local models through Ollama; reads and drafts email but can never send it; indexes your documents with cited answers.
+### [Ansible-AI-DevOps-Agent](https://github.com/vilaswasnik/Ansible-AI-DevOps-Agent)
+A chat front end for Ansible (Node.js/Express, OpenAI). Natural-language requests execute real playbooks and scripts, with live streamed output and approval-gated automation.
 
 ### [LinuxGPT-AI-Agent](https://github.com/vilaswasnik/LinuxGPT-AI-Agent)
 Plain-English Linux questions in, commands out (Python). Uses GPT-4 reasoning grounded in a bundled commands database, safety checks, an educational mode, and a bundled command-line interface.
 
-### [Ansible-AI-DevOps-Agent](https://github.com/vilaswasnik/Ansible-AI-DevOps-Agent)
-A chat front end for Ansible (Node.js/Express, OpenAI). Natural-language requests execute real playbooks and scripts, with live streamed output and approval-gated automation.
+### [MrVilsyAgent](https://github.com/vilaswasnik/MrVilsyAgent)
+A local-first personal AI agent for Windows (Tauri, React, TypeScript, Rust). Runs local models through Ollama; reads and drafts email but can never send it; indexes your documents with cited answers.
 
 ### [anapana-Meditation-App](https://github.com/vilaswasnik/anapana-Meditation-App)
 An offline-first meditation timer PWA for Anapana breath meditation — gentle bells, streaks, dark mode, accessibility, and no tracking.
