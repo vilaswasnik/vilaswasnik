@@ -16,6 +16,15 @@ A chat front end for Ansible (Node.js/Express, OpenAI). Natural-language request
 ### [LinuxGPT-AI-Agent](https://github.com/vilaswasnik/LinuxGPT-AI-Agent)
 Plain-English Linux questions in, commands out (Python). Uses GPT-4 reasoning grounded in a bundled commands database, safety checks, an educational mode, and a bundled command-line interface.
 
+### [Prometheus-Grafana-Alertmanager-Blackbox-LAB](https://github.com/vilaswasnik/Prometheus-Grafana-Alertmanager-Blackbox-LAB)
+A self-contained monitoring stack — Prometheus, Grafana, Alertmanager, and Blackbox Exporter running together as one hands-on lab.
+
+### [awx-ansible-lab](https://github.com/vilaswasnik/awx-ansible-lab)
+Hands-on AWX lab — running Ansible automation through AWX (the open-source Ansible Tower) with inventories, credentials, and job templates.
+
+### [Puppet-LAB](https://github.com/vilaswasnik/Puppet-LAB)
+Hands-on Puppet infrastructure automation lab — manifests, modules, and configuration management practice.
+
 ### [MrVilsyAgent](https://github.com/vilaswasnik/MrVilsyAgent)
 A local-first personal AI agent for Windows (Tauri, React, TypeScript, Rust). Runs local models through Ollama; reads and drafts email but can never send it; indexes your documents with cited answers.
 
@@ -24,9 +33,6 @@ An offline-first meditation timer PWA for Anapana breath meditation — gentle b
 
 ## Labs and experiments
 
-- [Prometheus-Grafana-Alertmanager-Blackbox-LAB](https://github.com/vilaswasnik/Prometheus-Grafana-Alertmanager-Blackbox-LAB) — a self-contained monitoring stack using Prometheus, Grafana, Alertmanager, and Blackbox Exporter.
-- [awx-ansible-lab](https://github.com/vilaswasnik/awx-ansible-lab) — AWX and Ansible automation lab.
-- [Puppet-LAB](https://github.com/vilaswasnik/Puppet-LAB) — hands-on Puppet infrastructure automation lab.
 - [testingscripts-git-repo](https://github.com/vilaswasnik/testingscripts-git-repo) — Ansible practice playbooks: nginx and vsftpd installs, inventories, and test scripts.
 - [ai-agents-learning-lab](https://github.com/vilaswasnik/ai-agents-learning-lab) — LangChain, LangGraph, CrewAI, AutoGen, and Copilot Studio applied to Linux server incident triage.
 - [voice-agent-for-website-customer-support](https://github.com/vilaswasnik/voice-agent-for-website-customer-support) — voice-based website customer support agent.
