@@ -6,6 +6,8 @@ Certifications: **RHCSA** (Red Hat) · **CSM** (Certified Scrum Master) · **SAF
 
 My day work is RHEL administration, patching and vulnerability remediation, Ansible automation, and application platform engineering. My side work — much of what's below — asks one question: how can AI and automation make infrastructure operations safer, faster, and easier to understand?
 
+Lately I've been building hands-on labs to keep the fundamentals sharp — AWX, Puppet, and a full Prometheus / Grafana / Alertmanager monitoring stack. This profile now holds **19 public repositories**.
+
 ## Featured projects
 
 ### [MrVilsyAgent](https://github.com/vilaswasnik/MrVilsyAgent)
@@ -22,11 +24,12 @@ An offline-first meditation timer PWA for Anapana breath meditation — gentle b
 
 ## Labs and experiments
 
+- [Prometheus-Grafana-Alertmanager-Blackbox-LAB](https://github.com/vilaswasnik/Prometheus-Grafana-Alertmanager-Blackbox-LAB) — a self-contained monitoring stack using Prometheus, Grafana, Alertmanager, and Blackbox Exporter.
+- [awx-ansible-lab](https://github.com/vilaswasnik/awx-ansible-lab) — AWX and Ansible automation lab.
+- [Puppet-LAB](https://github.com/vilaswasnik/Puppet-LAB) — hands-on Puppet infrastructure automation lab.
+- [testingscripts-git-repo](https://github.com/vilaswasnik/testingscripts-git-repo) — Ansible practice playbooks: nginx and vsftpd installs, inventories, and test scripts.
 - [ai-agents-learning-lab](https://github.com/vilaswasnik/ai-agents-learning-lab) — LangChain, LangGraph, CrewAI, AutoGen, and Copilot Studio applied to Linux server incident triage.
 - [voice-agent-for-website-customer-support](https://github.com/vilaswasnik/voice-agent-for-website-customer-support) — voice-based website customer support agent.
-- [Prometheus-Grafana-Alertmanager-Blackbox-LAB](https://github.com/vilaswasnik/Prometheus-Grafana-Alertmanager-Blackbox-LAB) — a self-contained monitoring stack using Prometheus, Grafana, Alertmanager, and Blackbox Exporter.
-- [Puppet-LAB](https://github.com/vilaswasnik/Puppet-LAB) — hands-on Puppet infrastructure automation lab.
-- [awx-ansible-lab](https://github.com/vilaswasnik/awx-ansible-lab) — AWX and Ansible automation lab.
 - [agentic-ai-devops-os](https://github.com/vilaswasnik/agentic-ai-devops-os) — multi-agent DevOps automation with AWS Bedrock and Docker.
 - [mr-agent](https://github.com/vilaswasnik/mr-agent) — autonomous GitHub ecosystem auditing and repository maintenance agent.
 - [agentic-rag-system](https://github.com/vilaswasnik/agentic-rag-system) — multi-agent RAG with AutoGen, LangChain, and ChromaDB.
